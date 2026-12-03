@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio MQ – Commercialista e Revisore Legale</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f7f6f2;--surf:#fff;--text:#1d2433;--mut:#5b6475;--pri:#14284b;--acc:#a8864a;--line:#e0ddd3;--on:#fff;--ft:#14284b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1117;--surf:#151a22;--text:#e7e4dc;--mut:#98a0ae;--pri:#e3d9bf;--acc:#c9a766;--line:#252b36;--on:#0d1117;--ft:#07090d}}
+:root[data-theme="dark"]{--bg:#0d1117;--surf:#151a22;--text:#e7e4dc;--mut:#98a0ae;--pri:#e3d9bf;--acc:#c9a766;--line:#252b36;--on:#0d1117;--ft:#07090d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(110px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,Arial,sans-serif;transition:background .6s ease,color .6s ease}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;color:var(--pri);line-height:1.25;transition:color .6s ease}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surf);border-bottom:1px solid var(--line);transition:background .6s ease,border-color .6s ease}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 24px;max-width:1080px;margin:0 auto}
+.logo{display:flex;flex-direction:column;align-items:center;text-decoration:none;gap:3px}
+.logo b{width:46px;height:46px;border-radius:50%;border:2px solid var(--acc);display:grid;place-items:center;font:700 16px "Libre Baskerville",Georgia,serif;color:var(--pri);letter-spacing:1px}
+.logo small{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+nav{display:flex;align-items:center;gap:22px}
+nav a.l{text-decoration:none;font-size:14px;font-weight:500;color:var(--text);padding:4px 0;border-bottom:2px solid transparent;transition:border-color .2s}
+nav a.l:hover{border-color:var(--acc)}
+.btn{display:inline-block;background:var(--pri);color:var(--on);text-decoration:none;padding:11px 20px;border-radius:3px;font-size:14px;font-weight:600;border:1px solid var(--pri);cursor:pointer;font-family:inherit;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:transparent;color:var(--pri)}
+.btn.o{background:transparent;color:var(--pri)}
+.btn.o:hover{background:var(--pri);color:var(--on)}
+.cta{background:var(--acc);border-color:var(--acc);color:#fff;padding:9px 16px}
+.cta:hover{background:transparent;color:var(--acc)}
+.tg{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;font-size:16px;transition:transform .5s ease,border-color .3s}
+.tg:hover{border-color:var(--acc)}
+.tg.spin{transform:rotate(360deg)}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:26px;cursor:pointer}
+section{padding:88px 0}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);font-weight:600;margin:0 0 10px}
+.hero{padding:120px 0 104px;color:#fff;background:radial-gradient(ellipse at 85% 10%,rgba(201,167,102,.38),transparent 55%),linear-gradient(135deg,#0c1a35 0%,#14284b 45%,#2b4a82 100%)}
+.hero .eyebrow{color:#dcc590;font-size:12px;margin:0 0 22px;max-width:none}
+.hero .hn{font:700 clamp(20px,3vw,26px) "Libre Baskerville",Georgia,serif;color:#fff;margin:0 0 8px;max-width:none}
+.hero h1{font-size:clamp(30px,5vw,48px);max-width:760px;margin:0 0 20px;color:#fff}
+.hero p{max-width:620px;color:rgba(255,255,255,.82);font-size:18px;margin:0 0 32px}
+.hero .btn{background:#fff;color:#14284b;border-color:#fff}
+.hero .btn:hover{background:transparent;color:#fff}
+.hero .btn.o{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn.o:hover{background:#fff;color:#14284b}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{background:var(--surf);border:1px solid var(--line);border-top:3px solid var(--acc);padding:26px;transition:background .6s,border-color .6s,transform .25s}
+.card:hover{transform:translateY(-3px)}
+.card h3{font-size:17px;margin:0 0 8px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.alt{background:var(--surf);border-block:1px solid var(--line);transition:background .6s}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}
+.two p{color:var(--mut)}
+.stats{display:grid;gap:16px}
+.stat{border-left:3px solid var(--acc);padding:4px 0 4px 18px}
+.stat b{display:block;font:700 19px "Libre Baskerville",Georgia,serif;color:var(--pri);margin-bottom:2px}
+.stat span{font-size:14px;color:var(--mut)}
+form{display:grid;gap:14px}
+label{font-size:13px;font-weight:600;display:grid;gap:6px}
+input,textarea,select{font:inherit;padding:11px 12px;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:3px;transition:background .6s,color .6s,border-color .3s}
+input:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:0}
+.ct{display:grid;grid-template-columns:1fr 1fr;background:var(--surf);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:background .6s,border-color .6s}
+.ctl{padding:24px 40px 40px}
+.ctl dl{margin:0 0 28px}
+.ctl dl>div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ctl dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:600;padding-top:3px}
+.ctl dd{margin:0}
+.ctl dd a{text-decoration:none;border-bottom:1px solid var(--line)}
+.ctl dd a:hover{border-color:var(--acc)}
+.ctl .btns{display:grid;gap:12px}
+.ctl .btn{text-align:center;border-radius:999px;padding:14px 20px}
+.ctr{display:grid;place-items:center;text-align:center;padding:40px 32px;color:var(--mut);background:linear-gradient(135deg,var(--bg),var(--surf));transition:background .6s}
+.ctr .pin{font-size:30px;color:var(--acc);margin-bottom:8px}
+.ctr p{max-width:300px;margin:0 0 20px}
+@media(max-width:860px){.ct{grid-template-columns:1fr}.ctl{padding:12px 24px 32px}.ctl dl>div{grid-template-columns:90px 1fr}}
+footer{background:var(--ft);color:#fff;padding:48px 0 28px;font-size:14px;transition:background .6s}
+footer a{color:#fff;opacity:.85}
+footer .cols{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer h4{margin:0 0 14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.65;font-weight:600}
+footer .cols>div{min-width:180px;line-height:1.7}
+footer .cp{margin-top:32px;padding-top:18px;border-top:1px solid rgba(128,128,128,.4);opacity:.75;font-size:13px}
+.legal{padding:64px 0}
+.legal section{padding:32px 0;border-bottom:1px solid var(--line)}
+.legal h3{font-size:18px;margin:22px 0 6px}
+.legal p,.legal li{color:var(--mut);font-size:15px}
+.pref{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pref span{font-size:14px;color:var(--mut)}
+#ck{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:620px;margin:auto;background:var(--surf);border:1px solid var(--line);border-top:3px solid var(--acc);padding:18px 20px;z-index:30;font-size:14px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+#ck p{margin:0 0 12px;color:var(--mut)}
+#ck .btn{padding:8px 14px;font-size:13px}
+.hide{display:none!important}
+@media(max-width:860px){
+.burger{display:block}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--surf);flex-direction:column;align-items:stretch;padding:18px 24px;gap:14px;border-bottom:1px solid var(--line)}
+nav.open{display:flex}
+.two{grid-template-columns:1fr;gap:32px}
+section{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar">
+<a class="logo" href="#home" aria-label="Studio MQ"><b>MQ</b><small>Commercialista e revisore legale</small></a>
+<button class="burger" id="bg" aria-label="Apri il menu">☰</button>
+<nav id="nav">
+<a class="l" href="#servizi">Servizi</a>
+<a class="l" href="#studio">Lo studio</a>
+<a class="l" href="#contatti">Contatti</a>
+<a class="btn cta" href="#contatti">Prenota una consulenza gratuita</a>
+<button class="tg" id="tg" aria-label="Attiva modalità notte">☾</button>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+<div class="wrap">
+<p class="hn">Dott. Michele Quartieri</p>
+<p class="eyebrow">Commercialista · Revisore legale</p>
+<h1>Competenza e riservatezza al servizio di imprese, professionisti e famiglie.</h1>
+<p>Assistenza contabile, fiscale e societaria con un unico interlocutore, dalla tenuta della contabilità alla revisione legale dei conti.</p>
+<div class="row"><a class="btn" href="#contatti">Prenota una consulenza gratuita</a><a class="btn o" href="#servizi">Scopri i servizi</a></div>
+</div>
+</section>
+
+<section id="servizi">
+<div class="wrap">
+<p class="eyebrow">Servizi</p>
+<h2>Di cosa mi occupo</h2>
+<div class="grid">
+<div class="card"><h3>Revisione legale</h3><p>Revisione legale dei conti per società e enti, con relazioni redatte secondo i principi di revisione applicabili.</p></div>
+<div class="card"><h3>Contabilità</h3><p>Contabilità semplificata, ordinaria e per professionisti, con registrazioni puntuali e adempimenti nei termini.</p></div>
+<div class="card"><h3>Bilanci</h3><p>Redazione e deposito del bilancio d’esercizio, con nota integrativa e analisi degli indici principali.</p></div>
+<div class="card"><h3>Dichiarazioni fiscali</h3><p>Predisposizione e invio delle dichiarazioni dei redditi, IVA e dei sostituti d’imposta.</p></div>
+<div class="card"><h3>IMU</h3><p>Calcolo, versamento e dichiarazione dell’imposta municipale propria su immobili e terreni.</p></div>
+<div class="card"><h3>Dichiarazioni di successione</h3><p>Assistenza completa nella presentazione della dichiarazione e nelle volture successive.</p></div>
+<div class="card"><h3>Consulenze aziendali</h3><p>Pianificazione fiscale, scelta della forma societaria, controllo di gestione e supporto alle decisioni.</p></div>
+<div class="card"><h3>Contratti di locazione</h3><p>Redazione, registrazione e gestione degli adempimenti dei contratti di locazione.</p></div>
+<div class="card"><h3>Rateizzazione di multe</h3><p>Richiesta di rateizzazione di sanzioni regionali e comunali, con istruttoria della pratica.</p></div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="studio">
+<div class="wrap two">
+<div>
+<p class="eyebrow">Lo studio</p>
+<h2>Un metodo basato su rigore e chiarezza</h2>
+<p>Lo studio opera a Napoli e assiste clienti di dimensioni e settori diversi. Ogni incarico è seguito direttamente dal professionista, senza passaggi intermedi: chi conosce la tua pratica è sempre la persona con cui parli.</p>
+<p>Il lavoro si fonda su tre principi: rispetto delle scadenze, trasparenza sui compensi concordati in anticipo e riservatezza assoluta sulle informazioni affidate.</p>
+</div>
+<div class="stats">
+<div class="stat"><b>Scadenze rispettate</b><span>Calendario fiscale monitorato per ogni cliente, con avvisi anticipati.</span></div>
+<div class="stat"><b>Compensi chiari</b><span>Preventivo concordato per iscritto prima dell’avvio dell’incarico.</span></div>
+<div class="stat"><b>Riservatezza</b><span>Segreto professionale su tutte le informazioni che mi affidi.</span></div>
+</div>
+</div>
+</section>
+
+<section id="contatti">
+<div class="wrap">
+<p class="eyebrow">Contatti</p>
+<h2>Prenota una consulenza gratuita</h2>
+<div class="ct">
+<div class="ctl">
+<dl>
+<div><dt>Sede</dt><dd>Via Michelangelo Schipa 44<br>80122 Napoli (NA)</dd></div>
+<div><dt>Telefono</dt><dd><a href="tel:+39081667241">081 667241</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:quartieri.michele@virgilio.it">quartieri.michele@virgilio.it</a></dd></div>
+<div><dt>Orari</dt><dd>Lunedì – Venerdì · 9:00 – 18:00</dd></div>
+</dl>
+<div class="btns"><a class="btn" href="tel:+39081667241">Chiama ora</a></div>
+</div>
+<div class="ctr">
+<div>
+<div class="pin">◈</div>
+<p>La mappa di Google richiede cookie di terze parti: si apre solo su tua richiesta, in una nuova scheda.</p>
+<a class="btn o" style="border-radius:999px" href="https://www.google.com/maps/search/?api=1&query=Via+Michelangelo+Schipa+44+80122+Napoli" target="_blank" rel="noopener">Apri su Google Maps</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<main id="legal" class="hide">
+<div class="wrap legal">
+<p><a href="#home">← Torna al sito</a></p>
+<section id="privacy">
+<h2>Privacy Policy</h2>
+<p>Informativa ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 (GDPR).</p>
+<h3>Titolare del trattamento</h3>
+<p>Dott. Michele Quartieri, commercialista e revisore legale, Via Michelangelo Schipa 44, 80122 Napoli – P.IVA 07132500633 – email: quartieri.michele@virgilio.it.</p>
+<h3>Dati trattati e finalità</h3>
+<p>I dati che comunichi per telefono o via email (nome, recapiti, contenuto del messaggio) sono trattati per rispondere alle richieste e fissare la consulenza. Base giuridica: misure precontrattuali su richiesta dell’interessato e consenso (art. 6, par. 1, lett. a e b).</p>
+<h3>Conservazione e destinatari</h3>
+<p>I dati sono conservati per il tempo necessario a gestire la richiesta e, se segue un incarico, per i termini di legge. Non sono diffusi; possono essere comunicati a fornitori di servizi tecnici nominati responsabili del trattamento.</p>
+<h3>Diritti dell’interessato</h3>
+<p>Puoi chiedere accesso, rettifica, cancellazione, limitazione, portabilità e opposizione scrivendo al Titolare. Hai inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (garanteprivacy.it).</p>
+</section>
+<section id="cookie">
+<h2>Cookie Policy</h2>
+<p>Questo sito usa solo cookie e strumenti di archiviazione tecnici, necessari al funzionamento: ricordano la scelta sulla modalità notte. Per questo non è richiesto il consenso. Non vengono usati cookie di profilazione né cookie analitici di terze parti.</p>
+<h3>Durata e gestione</h3>
+<p>La scelta resta memorizzata nel browser finché non viene cancellata; puoi eliminarla in qualsiasi momento dalle impostazioni del browser.</p>
+<p>Se in futuro verranno introdotti strumenti di analisi o servizi di terze parti, questa informativa sarà aggiornata e verrà richiesto il consenso preventivo.</p>
+</section>
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="cols">
+<div>
+<strong style="font:700 18px 'Libre Baskerville',Georgia,serif">Dott. Michele Quartieri</strong><br>Commercialista e revisore legale<br><br>
+P.IVA 07132500633<br>C.F. QRTMHL69H30F839O
+</div>
+<div>
+<h4>Navigazione</h4>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#servizi">Servizi</a></li>
+<li><a href="#studio">Lo studio</a></li>
+<li><a href="#contatti">Contatti</a></li>
+<li><a href="#contatti">Prenota una consulenza gratuita</a></li>
+</ul>
+</div>
+<div>
+<h4>Contatti</h4>
+<ul>
+<li>Via Michelangelo Schipa 44<br>80122 Napoli (NA)</li>
+<li><a href="tel:+39081667241">081 667241</a></li>
+<li><a href="mailto:quartieri.michele@virgilio.it">quartieri.michele@virgilio.it</a></li>
+<li>Lun–Ven · 9:00–18:00</li>
+</ul>
+</div>
+<div>
+<h4>Informative</h4>
+<ul>
+<li><a href="#privacy">Privacy Policy</a></li>
+<li><a href="#cookie">Cookie Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="cp">© 2026 Dott. Michele Quartieri. Tutti i diritti riservati.</div>
+</div>
+</footer>
+
+<script>
+(function(){
+var root=document.documentElement,tg=document.getElementById('tg');
+function sg(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function ss(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function dark(){var t=root.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function icon(){tg.textContent=dark()?'☀':'☾'}
+var st=sg('theme');if(st)root.setAttribute('data-theme',st);icon();
+tg.onclick=function(){var n=dark()?'light':'dark';root.setAttribute('data-theme',n);ss('theme',n);icon();tg.classList.add('spin');setTimeout(function(){tg.classList.remove('spin')},550)};
+var nav=document.getElementById('nav');
+document.getElementById('bg').onclick=function(){nav.classList.toggle('open')};
+var M=document.getElementById('main'),L=document.getElementById('legal'),legal={privacy:1,cookie:1};
+function route(){
+var h=location.hash.slice(1),isL=!!legal[h];
+M.classList.toggle('hide',isL);L.classList.toggle('hide',!isL);
+nav.classList.remove('open');
+var el=h&&document.getElementById(h);
+if(el&&el.offsetParent!==null)setTimeout(function(){el.scrollIntoView()},0);else window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
