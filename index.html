@@ -99,8 +99,15 @@ footer .cp{margin-top:32px;padding-top:18px;border-top:1px solid rgba(128,128,12
 .hide{display:none!important}
 @media(max-width:860px){
 .burger{display:block}
-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--surf);flex-direction:column;align-items:stretch;padding:18px 24px;gap:14px;border-bottom:1px solid var(--line)}
-nav.open{display:flex}
+nav{display:flex;visibility:hidden;opacity:0;transform:translateY(-14px);pointer-events:none;position:absolute;top:100%;left:0;right:0;background:var(--surf);flex-direction:column;align-items:stretch;padding:18px 24px;gap:14px;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(0,0,0,.12);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s}
+nav.open{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .3s ease,transform .3s ease,visibility 0s}
+nav>*{opacity:0;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease}
+nav.open>*{opacity:1;transform:none}
+nav.open>*:nth-child(1){transition-delay:.06s}
+nav.open>*:nth-child(2){transition-delay:.11s}
+nav.open>*:nth-child(3){transition-delay:.16s}
+nav.open>*:nth-child(4){transition-delay:.21s}
+nav.open>*:nth-child(5){transition-delay:.26s}
 .two{grid-template-columns:1fr;gap:32px}
 section{padding:64px 0}
 }
@@ -273,12 +280,14 @@ function icon(){tg.textContent=dark()?'☀':'☾'}
 var st=sg('theme');if(st)root.setAttribute('data-theme',st);icon();
 tg.onclick=function(){var n=dark()?'light':'dark';root.setAttribute('data-theme',n);ss('theme',n);icon();tg.classList.add('spin');setTimeout(function(){tg.classList.remove('spin')},550)};
 var nav=document.getElementById('nav');
-document.getElementById('bg').onclick=function(){nav.classList.toggle('open')};
+var bgb=document.getElementById('bg');
+function setN(o){nav.classList.toggle('open',o);bgb.textContent=o?'✕':'☰';bgb.setAttribute('aria-expanded',o)}
+bgb.onclick=function(){setN(!nav.classList.contains('open'))};
 var M=document.getElementById('main'),L=document.getElementById('legal'),legal={privacy:1,cookie:1};
 function route(){
 var h=location.hash.slice(1),isL=!!legal[h];
 M.classList.toggle('hide',isL);L.classList.toggle('hide',!isL);
-nav.classList.remove('open');
+setN(false);
 var el=h&&document.getElementById(h);
 if(el&&el.offsetParent!==null)setTimeout(function(){el.scrollIntoView()},0);else window.scrollTo(0,0);
 }
