@@ -10,8 +10,6 @@ studio-mq.html   → intero sito (pagina principale + informative legali)
 README.md        → questo file
 ```
 
-Rinomina `studio-mq.html` in `index.html` quando lo carichi sull'hosting.
-
 ## Sezioni
 
 **Pagina principale**
@@ -45,17 +43,6 @@ Il cambio di vista usa l'hash dell'URL, quindi non servono server né router. I 
 | Link Google Maps | pulsante "Apri su Google Maps" in `#contatti` |
 | Colori | variabili all'inizio del `<style>` |
 | Titolo scheda browser | tag `<title>` |
-
-## Note legali e privacy
-
-- Il sito non ha form né analytics e usa solo `localStorage` tecnico per la modalità notte. Per questo non c'è un banner cookie.
-- **Se aggiungi** Google Analytics, mappe incorporate, video YouTube, pixel pubblicitari o un form con invio dati, serve un banner con consenso preventivo (ad es. iubenda o Cookiebot) e vanno aggiornate Privacy e Cookie Policy.
-- I testi legali sono una base generica: fai verificare da un consulente prima della pubblicazione.
-- I caratteri (Libre Baskerville e Inter) sono caricati da Google Fonts. Il caricamento dai server Google trasmette l'IP del visitatore. Per evitarlo, scarica i font e inseriscili in locale con `@font-face`.
-
-## Pubblicazione
-
-Qualsiasi hosting statico va bene (Netlify, Cloudflare Pages, GitHub Pages o uno spazio web tradizionale): basta caricare `index.html`.
 
 ## Possibili sviluppi
 
